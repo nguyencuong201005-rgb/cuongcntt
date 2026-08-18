@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu Bản Thân - Nguyễn Phúc Cường</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .nav-index {
+            background: #eef2f5;
+            padding: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .nav-index h3 {
+            margin-bottom: 10px;
+            color: #1e3c72;
+        }
+
+        .nav-index ul {
+            list-style-type: none;
+            padding-left: 10px;
+        }
+
+        .nav-index li {
+            margin-bottom: 6px;
+        }
+
+        .nav-index a {
+            color: #2a5298;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .nav-index a:hover {
+            text-decoration: underline;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #1e3c72;
+            border-bottom: 2px solid #2a5298;
+            padding-bottom: 6px;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .info-item {
+            background: #f8f9fa;
+            padding: 12px 15px;
+            border-left: 4px solid #2a5298;
+            border-radius: 4px;
+        }
+
+        .info-item strong {
+            color: #555;
+            display: block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+
+        .info-item span {
+            font-size: 1.05rem;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .badge-list {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        .badge {
+            background: #e1f0ff;
+            color: #0066cc;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #f1f1f1;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- HEADER -->
+        <header class="header">
+            <h1>NGUYỄN PHÚC CƯỜNG</h1>
+            <p>Sinh viên Công nghệ Thông tin | Đam mê Lập trình & Thể thao</p>
+        </header>
+
+        <!-- MỤC LỤC (INDEX) -->
+        <nav class="nav-index">
+            <h3>📌 Mục Lục Index</h3>
+            <ul>
+                <li><a href="#thong-tin">1. Thông Tin Cá Nhân</a></li>
+                <li><a href="#so-thich">2. Sở Thích & Đam Mê</a></li>
+                <li><a href="#muc-tieu">3. Mục Tiêu Bản Thân</a></li>
+            </ul>
+        </nav>
+
+        <!-- NỘI DUNG CHÍNH -->
+        <main class="content">
+            
+            <!-- SECTION 1 -->
+            <section id="thong-tin" class="section">
+                <h2>1. Thông Tin Cá Nhân</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Họ và tên</strong>
+                        <span>Nguyễn Phúc Cường</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Lớp</strong>
+                        <span>CNTT 1 - Khóa 24</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Chuyên ngành</strong>
+                        <span>Công nghệ Thông tin</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2 -->
+            <section id="so-thich" class="section">
+                <h2>2. Sở Thích & Đam Mê</h2>
+                <p>Tôi yêu thích lối sống năng động và luôn tìm kiếm sự cân bằng giữa học tập công nghệ và rèn luyện thể lực.</p>
+                <div class="badge-list">
+                    <span class="badge">⚽ Bóng đá</span>
+                    <span class="badge">💻 Lập trình & Công nghệ</span>
+                    <span class="badge">🎮 Game trải nghiệm</span>
+                </div>
+            </section>
+
+            <!-- SECTION 3 -->
+            <section id="muc-tieu" class="section">
+                <h2>3. Mục Tiêu Bản Thân</h2>
+                <ul>
+                    <li><strong>Học tập:</strong> Hoàn thành tốt các môn chuyên ngành CNTT, nắm vững nền tảng lập trình.</li>
+                    <li><strong>Kỹ năng:</strong> Rèn luyện tư duy logic, làm việc nhóm và phát triển phần mềm.</li>
+                    <li><strong>Sự nghiệp:</strong> Trở thành một Lập trình viên chuyên nghiệp sau khi tốt nghiệp.</li>
+                </ul>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2026 Nguyễn Phúc Cường - CNTT1 K24</p>
+        </footer>
+    </div>
+
+</body>
+</html>
